@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:gravity="end|center_vertical"
+        android:text="0"
+        android:textSize="36sp"
+        android:padding="12dp"
+        android:background="#EEEEEE"
+        android:textColor="#000000"/>
+
+    <GridLayout
+        android:id="@+id/grid"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4">
+
+        <!-- Row 1 -->
+        <Button android:text="C"   android:onClick="onButtonClick"  />
+        <Button android:text="⌫"   android:onClick="onButtonClick"  />
+        <Button android:text="%"   android:onClick="onButtonClick" />
+        <Button android:text="÷"   android:onClick="onButtonClick"  />
+
+        <!-- Row 2 -->
+        <Button android:text="7"   android:onClick="onButtonClick"  />
+        <Button android:text="8"   android:onClick="onButtonClick"  />
+        <Button android:text="9"   android:onClick="onButtonClick" />
+        <Button android:text="×"   android:onClick="onButtonClick" />
+
+        <!-- Row 3 -->
+        <Button android:text="4"   android:onClick="onButtonClick"  />
+        <Button android:text="5"   android:onClick="onButtonClick"/>
+        <Button android:text="6"   android:onClick="onButtonClick"  />
+        <Button android:text="−"   android:onClick="onButtonClick"  />
+
+        <!-- Row 4 -->
+        <Button android:text="1"   android:onClick="onButtonClick" />
+        <Button android:text="2"   android:onClick="onButtonClick"  />
+        <Button android:text="3"   android:onClick="onButtonClick"  />
+        <Button android:text="+"   android:onClick="onButtonClick"  />
+
+        <!-- Row 5 -->
+        <Button android:text="0"
+            android:onClick="onButtonClick"
+            android:layout_columnSpan="2"
+             />
+        <Button android:text="."   android:onClick="onButtonClick" />
+        <Button android:text="="   android:onClick="onButtonClick" />
+
+    </GridLayout>
+</LinearLayout>
